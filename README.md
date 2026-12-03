@@ -74,6 +74,7 @@
 - [Google Search Console](https://search.google.com/search-console/about) - Search performance and indexing diagnostics useful for monitoring migration and redirect outcomes.
 - [Redirect Path](https://redirectpath.com/) - Browser extension for viewing HTTP status codes and redirect paths while browsing.
 - [Redirect Mapper](https://redirectmapper.com/) - Redirect-map generator for matching old and new URLs during website migrations.
+- [Redirect Sign-off Sheet](https://kit.chcbz.net/redirect-desk/signoff/) - Browser-based worksheet for reviewing competing Shopify redirect CSV destinations before import, without uploading the map.
 - [FindRedirect](https://findredirect.com/) - Migration checker for validating redirects, 301 implementations, and broken destinations.
 - [Redirect Tracer](https://redirecttrace.com/) - Redirect-chain and migration resource for tracing HTTP redirects and diagnosing implementation issues.
 - [Redirect Checker](https://www.redirect-checker.org/) - Online checker for inspecting redirect responses, status codes, and destination URLs.
