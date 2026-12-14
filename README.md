@@ -77,6 +77,7 @@
 - [FindRedirect](https://findredirect.com/) - Migration checker for validating redirects, 301 implementations, and broken destinations.
 - [Redirect Tracer](https://redirecttrace.com/) - Redirect-chain and migration resource for tracing HTTP redirects and diagnosing implementation issues.
 - [Redirect Checker](https://www.redirect-checker.org/) - Online checker for inspecting redirect responses, status codes, and destination URLs.
+- [RedirectSift](https://github.com/petrvlcek232/redirectsift) - Open-source CLI for checking Shopify redirect CSVs and comparing approved destinations with a crawl export.
 
 ## Guides
 
